@@ -1,0 +1,8 @@
+{
+  "name": "HỌC TỐT HÓA 12 -PHƯỢNG ",
+  "description": "Ứng dụng luyện thi và chẩn đoán lỗ hổng kiến thức môn Hóa học lớp 12 chuẩn GDPT 2018 sử dụng trí tuệ nhân tạo AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
